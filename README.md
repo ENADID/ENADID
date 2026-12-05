@@ -1,48 +1,24 @@
-<p align="center">
-  <img src="assets/profile-header.svg" width="100%" alt="ENADID — Development, Design, Engineering" />
-</p>
+<div align="center">
 
-<h3 align="center">Smart Systems &amp; Computer Engineering Student</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f766e,100:2dd4bf&height=220&section=header&text=I'm%20NADID&fontSize=56&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Software%20Developer&descSize=20&descAlignY=62" width="100%" />
 
-<p align="center">
-  Software Developer <span aria-hidden="true">·</span> UI Designer
-</p>
+<a href="https://github.com/ENADID">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=480&lines=Python+%7C+JavaScript+%7C+Mobile+Apps;Telegram+Bots+%7C+Web+%7C+Android" alt="Typing" />
+</a>
 
-<p align="center">
-  I’m interested in building practical software, designing clear user experiences,<br />
-  and exploring intelligent systems.
-</p>
+<br/><br/>
 
----
+<img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,git,github,linux,androidstudio&theme=dark" alt="Skills" />
 
-### PROFILE
+<br/><br/>
 
-I study Smart Systems &amp; Computer Engineering and enjoy working across software development and interface design. My focus is on creating useful, well-structured digital experiences and continuously improving my engineering skills.
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ENADID&show_icons=true&hide_border=false&border_color=14b8a6&bg_color=0d1117&title_color=2dd4bf&icon_color=22d3ee&text_color=c9d1d9&border_radius=12" alt="Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ENADID&layout=compact&hide_border=false&border_color=14b8a6&bg_color=0d1117&title_color=2dd4bf&text_color=c9d1d9&border_radius=12" alt="Top languages" />
 
-### AREAS OF INTEREST
+<br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Software%20Development-0D1716?style=for-the-badge&logo=visualstudiocode&logoColor=5EEAD4" alt="Software Development" />
-  <img src="https://img.shields.io/badge/Web%20Technologies-0D1716?style=for-the-badge&logo=html5&logoColor=5EEAD4" alt="Web Technologies" />
-  <img src="https://img.shields.io/badge/UI%2FUX%20Design-0D1716?style=for-the-badge&logo=figma&logoColor=5EEAD4" alt="UI and UX Design" />
-  <img src="https://img.shields.io/badge/Intelligent%20Systems-0D1716?style=for-the-badge&logo=probot&logoColor=5EEAD4" alt="Intelligent Systems" />
-</p>
+<img src="https://streak-stats.demolab.com?user=ENADID&background=0d1117&border=14b8a6&ring=2dd4bf&fire=22d3ee&currStreakNum=2dd4bf&sideNums=c9d1d9&currStreakLabel=2dd4bf&sideLabels=8b949e&dates=8b949e&border_radius=12" alt="Streak" />
 
-### TECHNOLOGIES
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,50:0f766e,100:0d1117&height=110&section=footer" width="100%" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,kotlin,android,git,github&theme=dark" alt="HTML, CSS, JavaScript, Python, Java, Kotlin, Android, Git, and GitHub" />
-</p>
-
-### GITHUB ACTIVITY
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ENADID&show_icons=true&hide_border=true&bg_color=0D1117&title_color=14B8A6&icon_color=14B8A6&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics for ENADID" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ENADID&layout=compact&hide_border=true&bg_color=0D1117&title_color=14B8A6&text_color=C9D1D9" alt="Most used programming languages" />
-</p>
-
----
-
-<p align="center">
-  <sub>Always learning. Building with purpose.</sub>
-</p>
+</div>
