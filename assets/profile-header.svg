@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">ENADID</title>
+  <desc id="desc">Personal profile banner for a software developer and UI designer studying smart systems and computer engineering.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07110F"/>
+      <stop offset="1" stop-color="#101B19"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0D9488"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#8ABAB2" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#14B8A6" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+  <ellipse cx="1000" cy="145" rx="320" ry="250" fill="url(#glow)"/>
+  <rect x="72" y="66" width="4" height="164" rx="2" fill="url(#accent)"/>
+  <text x="105" y="100" fill="#5EEAD4" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="4">PERSONAL PROFILE</text>
+  <text x="100" y="174" fill="#F2F7F6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="2">ENADID</text>
+  <text x="105" y="211" fill="#A8BFBA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="2">DEVELOPMENT  /  DESIGN  /  ENGINEERING</text>
+  <g fill="none" stroke="#2DD4BF" stroke-opacity=".42" stroke-width="1.5">
+    <path d="M805 78L930 130L1054 75L1124 151L1010 222L875 205L805 78Z"/>
+    <path d="M930 130L1010 222M1054 75L1010 222M875 205L930 130"/>
+    <circle cx="805" cy="78" r="5" fill="#14B8A6" stroke="none"/>
+    <circle cx="930" cy="130" r="7" fill="#5EEAD4" stroke="none"/>
+    <circle cx="1054" cy="75" r="5" fill="#14B8A6" stroke="none"/>
+    <circle cx="1124" cy="151" r="4" fill="#5EEAD4" stroke="none"/>
+    <circle cx="1010" cy="222" r="6" fill="#14B8A6" stroke="none"/>
+    <circle cx="875" cy="205" r="4" fill="#5EEAD4" stroke="none"/>
+  </g>
+  <path d="M105 250H1095" stroke="#42625C" stroke-opacity=".55"/>
+  <text x="105" y="273" fill="#78958F" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" letter-spacing="2">IDEAS INTO USEFUL SOFTWARE</text>
+</svg>
