@@ -1,41 +1,34 @@
-<div align="center">
+## 👋 Hi there
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,40:0f766e,100:2dd4bf&height=260&section=header&text=I'm%20NADID&fontSize=64&fontColor=ffffff&fontAlignY=42&animation=twinkling&desc=Software%20Developer&descSize=22&descAlignY=66" width="100%" />
+I'm NADID, a software developer and second-year university student.
+I build Telegram bots, web apps and Android apps, and I like turning everyday problems into tools that work.
 
-<a href="https://github.com/ENADID">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=520&lines=Python+%7C+JavaScript+%7C+Mobile+Apps;Telegram+Bots+%7C+Web+%7C+Android;Building+things+that+work" alt="Typing" />
-</a>
+## 🚀 Expertise
 
-<br/><br/>
+I focus on practical products: study tools that connect to Moodle, Telegram bots, installable web apps (PWA) and mobile apps for Android. Most of my work is in Python and JavaScript.
 
-<img src="https://img.shields.io/github/followers/ENADID?style=for-the-badge&logo=github&color=14b8a6&labelColor=0d1117" alt="Followers" />
-<img src="https://komarev.com/ghpvc/?username=ENADID&style=for-the-badge&color=14b8a6&labelColor=0d1117" alt="Views" />
-<img src="https://img.shields.io/github/stars/ENADID?style=for-the-badge&logo=github&color=22d3ee&labelColor=0d1117" alt="Stars" />
+Alongside the code, I care about clean interfaces and Arabic/English support, so what I build feels good to use and not only works.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:2dd4bf,100:0d1117&height=2&section=header" width="100%" />
+## 💻 Tech Stack
 
-## ⚡ Tech Stack
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Capacitor](https://img.shields.io/badge/CAPACITOR-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
+![Android](https://img.shields.io/badge/ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Telegram](https://img.shields.io/badge/TELEGRAM%20BOTS-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 
-<img src="https://img.shields.io/badge/Languages-0d1117?style=flat-square&labelColor=0d1117&color=2dd4bf" /><br/>
-<img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" alt="Languages" />
+## 🌐 Socials:
 
-<img src="https://img.shields.io/badge/Frameworks-0d1117?style=flat-square&labelColor=0d1117&color=2dd4bf" /><br/>
-<img src="https://skillicons.dev/icons?i=react,nodejs,androidstudio&theme=dark" alt="Frameworks" />
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ENADID)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/ENADID)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nadedashraf@gmail.com)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)
 
-<img src="https://img.shields.io/badge/Tools-0d1117?style=flat-square&labelColor=0d1117&color=2dd4bf" /><br/>
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" alt="Tools" />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:2dd4bf,100:0d1117&height=2&section=header" width="100%" />
-
-## 📊 GitHub Stats
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=ENADID&show_icons=true&hide_border=false&border_color=14b8a6&bg_color=0d1117&title_color=2dd4bf&icon_color=22d3ee&text_color=c9d1d9&border_radius=12" alt="Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ENADID&layout=compact&hide_border=false&border_color=14b8a6&bg_color=0d1117&title_color=2dd4bf&text_color=c9d1d9&border_radius=12" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=ENADID&background=0d1117&border=14b8a6&ring=2dd4bf&fire=22d3ee&currStreakNum=2dd4bf&sideNums=c9d1d9&currStreakLabel=2dd4bf&sideLabels=8b949e&dates=8b949e&border_radius=12" alt="Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ENADID&bg_color=0d1117&color=2dd4bf&line=14b8a6&point=22d3ee&area=true&area_color=14b8a6&hide_border=true&title_color=2dd4bf" alt="Activity graph" width="100%" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,50:0f766e,100:0d1117&height=120&section=footer" width="100%" />
-
-</div>
+> "Talk is cheap. Show me the code." — Linus Torvalds
